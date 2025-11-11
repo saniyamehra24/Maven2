@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite errors="0" failures="0" name="io.cucumber.core.plugin.JUnitFormatter" skipped="0" tests="1" time="0.209">
+    <testcase classname="Share data" name="share data scenario" time="0.007">
+        <system-out><![CDATA[Given variable comes here first.............................................passed
+When variable comes here second.............................................passed
+]]></system-out>
+    </testcase>
+</testsuite>
